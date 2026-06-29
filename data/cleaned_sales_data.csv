@@ -1,0 +1,6 @@
+order_Id,Customer Name,city,Order Date,Sales
+101,Alice,New York ,01/01/2025,500.0
+102,Bob,2025-01-02,700,700.0
+103,Charlie,Chicago,03-01-2025,700.0
+104,David,Los Angeles,2025/01/04,900.0
+105,Eve,New York,650,700.0
